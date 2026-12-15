@@ -1,0 +1,6 @@
+node_modules/
+
+# Сохранённые страницы ВК: личные данные (переписка, имена, фото). Не коммитить.
+fixtures/*.html
+fixtures/*.htm
+!fixtures/README.md
