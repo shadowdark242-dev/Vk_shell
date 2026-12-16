@@ -3,7 +3,10 @@
 Своя оболочка для мобильного сайта ВКонтакте (`m.vk.ru`): тёмная тема, боковое меню в духе Kate Mobile / SpaceVK,
 своя лента, стены, сообщества, друзья, фото и поиск. Работает поверх настоящего сайта — без VK API.
 
-> Статус: прототип в виде юзерскрипта. План — Android-приложение на WebView с этим же кодом.
+> Статус: прототип в виде юзерскрипта + Android-приложение на WebView с этим же кодом.
+
+Код разработки — в ветке [`source`](https://github.com/shadowdark242-dev/Vk_shell/tree/source).
+Здесь, в `main`, только документация и настройка сборки.
 
 ## Приложение для Android
 Готовый APK — в [Releases](https://github.com/shadowdark242-dev/Vk_shell/releases). Скачать на телефон, открыть, разрешить установку.
@@ -11,7 +14,7 @@
 ## Установка юзерскрипта (Firefox для Android)
 1. Firefox для Android → меню → «Расширения» → установить **Violentmonkey**.
 2. Открыть ссылку на скрипт — Violentmonkey предложит установить:
-   https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/main/userscript/vk-mod.user.js
+   https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/source/userscript/vk-mod.user.js
 3. Открыть https://m.vk.ru и войти в аккаунт.
 
 Обновления подтягиваются автоматически (Violentmonkey проверяет `@updateURL`).
@@ -28,9 +31,15 @@
 - На любой странице можно вернуться к оригинальному виду ВК.
 
 ## Разработка
+Весь код (`userscript/`, `android/`, `tests/`) — в ветке `source`:
 ```
+git checkout source
 npm install
 npm run check   # синтаксис
 npm test        # прогон на сохранённых страницах из fixtures/ (jsdom)
 ```
-Как готовить страницы для тестов — `fixtures/README.md`. Устройство — `docs/ARCHITECTURE.md`.
+Как готовить страницы для тестов — `fixtures/README.md` в ветке `source`. Устройство — `docs/ARCHITECTURE.md` (здесь, в `main`).
+
+## Сборка APK
+`.github/workflows/android.yml` (здесь, в `main`) собирает код из ветки `source` и выкладывает APK в Releases.
+Запуск — вручную (Actions → Android APK → Run workflow) или пушем тега `v*`.
