@@ -4,3 +4,11 @@ node_modules/
 fixtures/*.html
 fixtures/*.htm
 !fixtures/README.md
+
+# Ключ подписи Android — только в секретах GitHub
+*.jks
+*.keystore
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties

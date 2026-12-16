@@ -1,6 +1,6 @@
 {
   "name": "vk-shell",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "private": true,
   "description": "Своя оболочка поверх мобильного сайта ВКонтакте (m.vk.ru): юзерскрипт, потом Android WebView",
   "scripts": {

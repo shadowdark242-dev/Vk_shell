@@ -41,5 +41,13 @@
 - GitHub Actions пока не нужны. Если появятся — помнить про минуты и квоту артефактов (см. навык github-work).
 - Чего ещё не видели вживую (подгонять по присланным страницам): разметка мини-плеера ВК во время игры музыки, рекламный пост в ленте, список друзей с людьми, адреса «Ответов» и «Документов».
 
+## Android-приложение
+- `android/` — Kotlin, одна Activity с WebView (`dev.vkshell.app`), скрипт берётся прямо из `userscript/` (assets) и внедряется через `WebViewCompat.addDocumentStartJavaScript`.
+- Сборка только в GitHub Actions (`.github/workflows/android.yml`): вручную (Actions → Run workflow) или по тегу `v*`. APK — в Releases.
+- В облачной среде Claude собрать нельзя: закрыты dl.google.com / maven.google.com / services.gradle.org. Прокси не даёт работать с секретами и запуском Actions через API — секреты и запуск делает пользователь по прямым ссылкам.
+- Подпись: секреты `KEYSTORE_BASE64` и `SIGNING_STORE_PASSWORD` (alias `vkshell`, пароль ключа = пароль хранилища). Ключ в репозиторий не класть, даже зашифрованным.
+- `targetSdk 34` специально (на 35 Android 15 принудительно включает edge-to-edge).
+- `web.onPause()` не вызывать — иначе музыка останавливается при сворачивании.
+
 ## Дальше
 См. `docs/ROADMAP.md`.

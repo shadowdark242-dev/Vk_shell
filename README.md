@@ -5,7 +5,10 @@
 
 > Статус: прототип в виде юзерскрипта. План — Android-приложение на WebView с этим же кодом.
 
-## Установка (Android)
+## Приложение для Android
+Готовый APK — в [Releases](https://github.com/shadowdark242-dev/Vk_shell/releases). Скачать на телефон, открыть, разрешить установку.
+
+## Установка юзерскрипта (Firefox для Android)
 1. Firefox для Android → меню → «Расширения» → установить **Violentmonkey**.
 2. Открыть ссылку на скрипт — Violentmonkey предложит установить:
    https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/main/userscript/vk-mod.user.js

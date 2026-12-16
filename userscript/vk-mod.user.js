@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         VK Mod (прототип)
 // @namespace    vk-mod
-// @version      0.12
+// @version      0.13
 // @homepageURL  https://github.com/shadowdark242-dev/Vk_shell
 // @updateURL    https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/main/userscript/vk-mod.user.js
 // @downloadURL  https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/main/userscript/vk-mod.user.js
@@ -16,6 +16,9 @@
 
 (function () {
   'use strict';
+  // Только главное окно (не iframe) и только один раз — в приложении скрипт может внедряться дважды
+  if (window.top !== window || window.__vkmLoaded) return;
+  window.__vkmLoaded = true;
 
   /* =====================================================================
    *  1. НАСТРОЙКИ
