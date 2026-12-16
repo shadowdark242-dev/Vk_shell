@@ -27,7 +27,11 @@ jobs:
       KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
       SIGNING_STORE_PASSWORD: ${{ secrets.SIGNING_STORE_PASSWORD }}
     steps:
+      # Код живёт в ветке source (в main — только документация): берём её, а для
+      # сборки по тегу — ровно тот коммит, на который указывает тег.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_type == 'tag' && github.ref_name || 'source' }}
 
       - uses: actions/setup-java@v4
         with:

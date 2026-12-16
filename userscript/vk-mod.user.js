@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         VK Mod (прототип)
 // @namespace    vk-mod
-// @version      0.13
-// @homepageURL  https://github.com/shadowdark242-dev/Vk_shell
-// @updateURL    https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/main/userscript/vk-mod.user.js
-// @downloadURL  https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/main/userscript/vk-mod.user.js
+// @version      0.14
+// @homepageURL  https://github.com/shadowdark242-dev/Vk_shell/tree/source
+// @updateURL    https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/source/userscript/vk-mod.user.js
+// @downloadURL  https://raw.githubusercontent.com/shadowdark242-dev/Vk_shell/source/userscript/vk-mod.user.js
 // @description  Свой интерфейс поверх m.vk.ru: боковое меню, своя лента, темы и наборы иконок.
 // @match        https://m.vk.ru/*
 // @match        https://vk.ru/*
